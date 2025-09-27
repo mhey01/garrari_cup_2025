@@ -1,0 +1,55 @@
+﻿Pos.,Driver,Team,Grid,Stops,Best,Time,Pts.,driver type
+1,Gargar-Garrari,Scuderia Ferrari HP,2,2,1:29.956,44:59.802,25,Player
+2,Matt,Alpine,1,1,1:30.274,8.052,18,Player
+3,Aron-Senna,Visa Cash App Racing Bulls,3,2,1:30.512,11.933,15,Player
+4,Ronbonjovi,Williams,5,2,1:30.485,27.963,12,Player
+5,Gabriel BORTOLETO,KICK Sauber,7,2,1:32.433,52.52,10,AI
+6,Lewis HAMILTON,Scuderia Ferrari HP,9,2,1:32.451,59.078,8,AI
+7,Andrea Kimi ANTONELLI,Mercedes-AMG Petronas,8,2,1:33.119,+1:02.260,6,AI
+8,Pierre GASLY,Alpine,15,2,1:32.997,+1:11.733,4,AI
+9,Nico HULKENBERG,KICK Sauber,16,2,1:32.402,+1:19.096,2,AI
+10,Liam LAWSON,Visa Cash App Racing Bulls,17,2,1:32.969,+1:22.362,1,AI
+11,Yuki TSUNODA,Red Bull,11,2,1:32.911,+ 1 Lap,0,AI
+12,Fernando ALONSO,Aston Martin,10,3,1:32.382,+ 1 Lap,0,AI
+13,Carlos SAINZ,Williams,12,2,1:32.726,+ 1 Lap,0,AI
+14,Lance STROLL,Aston Martin,14,2,1:33.576,+ 1 Lap,0,AI
+15,Oscar PIASTRI,McLaren,19,2,1:33.895,+ 1 Lap,0,AI
+16,Oliver BEARMAN,Haas,20,2,1:34.393,+ 1 Lap,0,AI
+17,Zarxi,Mercedes-AMG Petronas,4,4,1:31.404,DNF,0,Player
+18,Esteban OCON,Haas,18,2,1:33.482,DNF,0,AI
+19,F1GAV1977,McLaren,6,2,1:33.620,DNF,0,Player
+20,Max VERSTAPPEN,Red Bull,13,1,1:33.248,DNF,0,AI
+,,,,,,,,
+Time,Lap,Driver,Team,Incident,Penalty,,,
+9.986,1,F1GAV1977,McLaren,Corner Cutting,Warning,,,
+10.317,1,Zarxi,Mercedes-AMG Petronas,Collision With Ronbonjovi,Warning,,,
+10.313,1,Ronbonjovi,Williams,Collision With Zarxi,Warning,,,
+47.355,1,Fernando ALONSO,Aston Martin,Collision With TSUNODA,Warning,,,
+49.246,1,Nico HULKENBERG,KICK Sauber,Collision With OCON,Warning,,,
+53.845,1,F1GAV1977,McLaren,Exceeded Track Limits,Warning,,,
+1:44.114,1,F1GAV1977,McLaren,Speeding in the Pit Lane,10 second Time Penalty,,,
+1:56.385,2,Aron-Senna,Visa Cash App Racing Bulls,Corner Cutting,Warning,,,
+3:29.109,3,Aron-Senna,Visa Cash App Racing Bulls,Exceeded Track Limits,Warning,,,
+3:53.869,3,Zarxi,Mercedes-AMG Petronas,Exceeded Track Limits,Warning,,,
+13:08.440,9,Aron-Senna,Visa Cash App Racing Bulls,Exceeded Track Limits,Warning,,,
+13:08.457,9,Aron-Senna,Visa Cash App Racing Bulls,Multiple Warnings,3 Second(s),,,
+13:28.911,9,F1GAV1977,McLaren,Exceeded Track Limits,Warning,,,
+13:28.927,9,F1GAV1977,McLaren,Multiple Warnings,3 Second(s),,,
+16:10.089,10,F1GAV1977,McLaren,Exceeded Track Limits,Warning,,,
+17:15.176,11,Max VERSTAPPEN,Red Bull,Mechanical Failure,DNF,,,
+18:00.010,11,F1GAV1977,McLaren,Speeding in the Pit Lane,10 second Time Penalty,,,
+18:33.503,12,Matt,Alpine,Speeding in the Pit Lane,10 second Time Penalty,,,
+20:45.398,14,Aron-Senna,Visa Cash App Racing Bulls,Exceeded Track Limits,Warning,,,
+24:16.779,16,Gargar-Garrari,Scuderia Ferrari HP,Exceeded Track Limits,Warning,,,
+24:16.813,16,Gargar-Garrari,Scuderia Ferrari HP,Exceeded Track Limits,Warning,,,
+24:16.861,16,Gargar-Garrari,Scuderia Ferrari HP,Exceeded Track Limits,Warning,,,
+24:16.879,16,Gargar-Garrari,Scuderia Ferrari HP,Multiple Warnings,3 Second(s),,,
+28:40.881,18,Zarxi,Mercedes-AMG Petronas,Severe Collision With SAINZ,10 second Time Penalty,,,
+32:52.118,21,Esteban OCON,Haas,Mechanical Failure,DNF,,,
+33:29.113,22,Ronbonjovi,Williams,Exceeded Track Limits,Warning,,,
+34:21.397,22,Zarxi,Mercedes-AMG Petronas,Collision With ALONSO,Warning,,,
+35:38.150,23,Ronbonjovi,Williams,Corner Cutting,Warning,,,
+35:59.350,24,Matt,Alpine,Exceeded Track Limits,Warning,,,
+37:06.327,23,Zarxi,Mercedes-AMG Petronas,Corner Cutting,10 second Time Penalty,,,
+44:24.876,29,Matt,Alpine,Exceeded Track Limits,Warning,,,
+44:57.858,29,Matt,Alpine,Unserved Penalty,10 Second(s),,,

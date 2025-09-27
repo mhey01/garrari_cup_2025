@@ -1,0 +1,88 @@
+﻿Pos.,Driver,Team,Grid,Stops,Best,Time,Pts.,driver type
+1,Matt,Alpine,1,1,1:29.235,39:53.530,25,Player
+2,Ronbonjovi,Williams,4,1,1:30.338,25.652,18,Player
+3,Zarxi,Mercedes-AMG Petronas,5,1,1:30.522,28.045,15,Player
+4,Sulphix,Mercedes-AMG Petronas,2,2,1:29.753,35.263,12,Player
+5,Gargar-Garrari,Scuderia Ferrari HP,3,2,1:29.683,37.755,10,Player
+6,Aron-Senna,Visa Cash App Racing Bulls,6,2,1:30.474,38.75,8,Player
+7,Gabriel BORTOLETO,KICK Sauber,8,2,1:31.849,+1:19.379,6,AI
+8,crushedtitan 67,Scuderia Ferrari HP,12,2,1:31.220,+1:37.529,4,Player
+9,Fernando ALONSO,Aston Martin,9,2,1:32.400,+ 1 Lap,2,AI
+10,Nico HULKENBERG,KICK Sauber,10,2,1:32.431,+ 1 Lap,1,AI
+11,Oscar PIASTRI,McLaren,18,2,1:32.566,+ 1 Lap,0,AI
+12,Liam LAWSON,Visa Cash App Racing Bulls,11,2,1:32.440,+ 1 Lap,0,AI
+13,Carlos SAINZ,Williams,7,2,1:32.277,+ 1 Lap,0,AI
+14,Yuki TSUNODA,Red Bull,13,2,1:32.879,+ 1 Lap,0,AI
+15,Esteban OCON,Haas,16,2,1:32.582,+ 1 Lap,0,AI
+16,Oliver BEARMAN,Haas,15,2,1:33.180,+ 1 Lap,0,AI
+17,Pierre GASLY,Alpine,14,2,1:33.256,+ 1 Lap,0,AI
+18,F1GAV1977,McLaren,20,3,1:30.427,+ 1 Lap,0,Player
+19,GreekFazeek,Red Bull,19,3,1:36.437,+ 2 Laps,0,Player
+20,Lance STROLL,Aston Martin,17,1,1:33.202,DNF,0,AI
+,,,,,,,,
+Time,Lap,Driver,Team,Incident,Penalty,,,
+12.063,1,Gargar-Garrari,Scuderia Ferrari HP,Collision With Ronbonjovi,Warning,,,
+12.028,1,Ronbonjovi,Williams,Collision With Gargar‑Garrari,Warning,,,
+12.568,1,Esteban OCON,Haas,Collision With STROLL,Warning,,,
+12.595,1,crushedtitan 67,Scuderia Ferrari HP,Collision With HULKENBERG,Warning,,,
+12.595,1,Nico HULKENBERG,KICK Sauber,Collision With crushedtitan 67,Warning,,,
+19.319,1,GreekFazeek,Red Bull,Corner Cutting,Warning,,,
+1:05.578,1,F1GAV1977,McLaren,Collision With STROLL,Warning,,,
+1:14.189,1,Esteban OCON,Haas,Collision With F1GAV1977,Warning,,,
+1:14.222,1,F1GAV1977,McLaren,Collision With OCON,Warning,,,
+1:14.271,1,Esteban OCON,Haas,Collision With F1GAV1977,Warning,,,
+1:17.544,1,GreekFazeek,Red Bull,Exceeded Track Limits,Warning,,,
+1:32.425,1,crushedtitan 67,Scuderia Ferrari HP,Exceeded Track Limits,Warning,,,
+2:04.507,2,crushedtitan 67,Scuderia Ferrari HP,Exceeded Track Limits,Warning,,,
+2:31.484,2,Sulphix,Mercedes-AMG Petronas,Exceeded Track Limits,Warning,,,
+2:55.787,2,Ronbonjovi,Williams,Exceeded Track Limits,Warning,,,
+3:13.727,3,crushedtitan 67,Scuderia Ferrari HP,Exceeded Track Limits,Warning,,,
+3:13.744,3,crushedtitan 67,Scuderia Ferrari HP,Multiple Warnings,3 Second(s),,,
+3:20.579,2,F1GAV1977,McLaren,Speeding in the Pit Lane,10 second Time Penalty,,,
+3:37.701,3,crushedtitan 67,Scuderia Ferrari HP,Exceeded Track Limits,Warning,,,
+3:56.950,3,Sulphix,Mercedes-AMG Petronas,Exceeded Track Limits,Warning,,,
+6:07.967,4,crushedtitan 67,Scuderia Ferrari HP,Exceeded Track Limits,Warning,,,
+7:06.100,5,Ronbonjovi,Williams,Exceeded Track Limits,Warning,,,
+9:17.124,6,crushedtitan 67,Scuderia Ferrari HP,Exceeded Track Limits,Warning,,,
+9:17.140,6,crushedtitan 67,Scuderia Ferrari HP,Multiple Warnings,3 Second(s),,,
+10:02.880,7,Sulphix,Mercedes-AMG Petronas,Exceeded Track Limits,Warning,,,
+10:02.886,7,Sulphix,Mercedes-AMG Petronas,Multiple Warnings,3 Second(s),,,
+10:22.613,6,GreekFazeek,Red Bull,Exceeded Track Limits,Warning,,,
+10:22.631,6,GreekFazeek,Red Bull,Multiple Warnings,3 Second(s),,,
+10:22.697,6,GreekFazeek,Red Bull,Exceeded Track Limits,Warning,,,
+13:02.736,8,F1GAV1977,McLaren,Exceeded Track Limits,Warning,,,
+13:31.269,8,GreekFazeek,Red Bull,Exceeded Track Limits,Warning,,,
+13:51.856,9,GreekFazeek,Red Bull,Exceeded Track Limits,Warning,,,
+13:51.873,9,GreekFazeek,Red Bull,Multiple Warnings,3 Second(s),,,
+16:32.667,11,crushedtitan 67,Scuderia Ferrari HP,Exceeded Track Limits,Warning,,,
+19:02.744,12,F1GAV1977,McLaren,Exceeded Track Limits,Warning,,,
+19:58.797,13,Lance STROLL,Aston Martin,Mechanical Failure,DNF,,,
+20:07.514,12,GreekFazeek,Red Bull,Exceeded Track Limits,Warning,,,
+21:14.905,13,F1GAV1977,McLaren,Exceeded Track Limits,Warning,,,
+21:14.923,13,F1GAV1977,McLaren,Multiple Warnings,3 Second(s),,,
+22:15.718,14,crushedtitan 67,Scuderia Ferrari HP,Exceeded Track Limits,Warning,,,
+22:28.272,14,GreekFazeek,Red Bull,Exceeded Track Limits,Warning,,,
+23:27.147,14,GreekFazeek,Red Bull,Exceeded Track Limits,Warning,,,
+23:27.165,14,GreekFazeek,Red Bull,Multiple Warnings,3 Second(s),,,
+24:25.180,16,crushedtitan 67,Scuderia Ferrari HP,Collision With BORTOLETO,Warning,,,
+25:36.995,15,GreekFazeek,Red Bull,Corner Cutting,10 second Time Penalty,,,
+26:06.942,16,GreekFazeek,Red Bull,Exceeded Track Limits,Warning,,,
+26:17.376,17,crushedtitan 67,Scuderia Ferrari HP,Exceeded Track Limits,Warning,,,
+26:17.393,17,crushedtitan 67,Scuderia Ferrari HP,Multiple Warnings,3 Second(s),,,
+26:51.202,16,GreekFazeek,Red Bull,Exceeded Track Limits,Warning,,,
+27:08.853,16,GreekFazeek,Red Bull,Exceeded Track Limits,Warning,,,
+27:08.870,16,GreekFazeek,Red Bull,Multiple Warnings,3 Second(s),,,
+27:37.639,18,Zarxi,Mercedes-AMG Petronas,Exceeded Track Limits,Warning,,,
+27:40.993,17,F1GAV1977,McLaren,Exceeded Track Limits,Warning,,,
+32:29.031,19,GreekFazeek,Red Bull,Exceeded Track Limits,Warning,,,
+32:50.203,21,Aron-Senna,Visa Cash App Racing Bulls,Exceeded Track Limits,Warning,,,
+34:33.149,22,crushedtitan 67,Scuderia Ferrari HP,Exceeded Track Limits,Warning,,,
+34:59.281,21,GreekFazeek,Red Bull,Exceeded Track Limits,Warning,,,
+35:28.669,23,crushedtitan 67,Scuderia Ferrari HP,Exceeded Track Limits,Warning,,,
+35:38.972,21,GreekFazeek,Red Bull,Exceeded Track Limits,Warning,,,
+35:38.989,21,GreekFazeek,Red Bull,Multiple Warnings,3 Second(s),,,
+36:29.896,23,crushedtitan 67,Scuderia Ferrari HP,Exceeded Track Limits,Warning,,,
+36:29.913,23,crushedtitan 67,Scuderia Ferrari HP,Multiple Warnings,3 Second(s),,,
+36:46.707,24,Gargar-Garrari,Scuderia Ferrari HP,Exceeded Track Limits,Warning,,,
+37:21.237,23,F1GAV1977,McLaren,Exceeded Track Limits,Warning,,,
+39:40.052,26,Sulphix,Mercedes-AMG Petronas,Exceeded Track Limits,Warning,,,
